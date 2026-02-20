@@ -1,0 +1,49 @@
+.section {
+  height: 50vh;
+  background-image: url("https://static.vecteezy.com/system/resources/previews/021/608/653/large_2x/red-and-black-wave-abstract-background-suitable-for-landing-page-and-computer-desktop-background-3d-free-vector.jpg");
+  background-size: 110% auto;   
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;      
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #110f0f;
+  margin-top: 65px;
+}
+
+.title {
+  margin-top: 12px;
+  font-size: 35px;
+  color: white;
+  font-weight: 800;
+  font-style: oblique;
+}
+
+.dark-theme {
+  min-height: 100vh;
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.whiteText {
+  padding-top: 40px;
+  padding-left: 13px;
+  padding-right: 20px;
+  text-align: center;
+  color:#e0e0e0;
+  font-weight: 500;
+  font-size: 17px;
+}
